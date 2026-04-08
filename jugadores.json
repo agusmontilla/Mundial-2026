@@ -1,0 +1,374 @@
+[
+    {
+        "id": 1,
+        "nombre": "Emiliano Martinez",
+        "edad": 33,
+        "equipo": "Aston Villa",
+        "posicion": "Arquero",
+        "foto": "image/dibu.webp"
+    },
+    {
+        "id": 2,
+        "nombre": "Geronimo Rulli",
+        "edad": 33,
+        "equipo": "Olympique Marsella",
+        "posicion": "Arquero",
+        "foto": "image/rulli.webp"
+    },
+    {
+        "id": 3,
+        "nombre": "Franco Armani",
+        "edad": 38,
+        "equipo": "River Plate",
+        "posicion": "Arquero",
+        "foto": "image/armani.webp"
+    },
+    {
+        "id": 4,
+        "nombre": "Walter Benitez",
+        "edad": 32,
+        "equipo": "Crystal Palace",
+        "posicion": "Arquero",
+        "foto": "image/benitez.webp"
+    },
+    {
+        "id": 5,
+        "nombre": "Agustin Rossi",
+        "edad": 30,
+        "equipo": "Flamengo",
+        "posicion": "Arquero",
+        "foto": "image/rossi.webp"
+    },
+    {
+        "id": 6,
+        "nombre": "Juan Musso",
+        "edad": 31,
+        "equipo": "Atletico de Madrid",
+        "posicion": "Arquero",
+        "foto": "image/musso.webp"
+    },
+    {
+        "id": 7,
+        "nombre": "Cristian Romero",
+        "edad": 27,
+        "equipo": "tottenham",
+        "posicion": "Defensor",
+        "detalle": "Central",
+        "foto": "image/cuti.webp"
+    },
+    {
+        "id": 8,
+        "nombre": "Nicolas Otamendi",
+        "edad": 37,
+        "equipo": "Benfica",
+        "posicion": "Defensor",
+        "detalle": "Central",
+        "foto": "image/otamendi.webp"
+    },
+    {
+        "id": 9,
+        "nombre": "Lisandro Martinez",
+        "edad": 27,
+        "equipo": "Manchester United",
+        "posicion": "Defensor",
+        "detalle": "Central",
+        "foto": "image/licha.webp"
+    },
+    {
+        "id": 10,
+        "nombre": "Juan Foyth",
+        "edad": 27,
+        "equipo": "Villareal",
+        "posicion":"Defensor",
+        "detalle":"Central",
+        "foto":"image/foyth.webp"
+    },
+    {
+        "id": 11,
+        "nombre": "Leonardo Balerdi",
+        "edad": 26,
+        "equipo": "Olympique Marsella",
+        "posicion": "Defensor",
+        "detalle": "Central",
+        "foto": "image/balerdi.webp"
+    },
+    {
+        "id": 12,
+        "nombre": "Nahuel Molina",
+        "edad": 27,
+        "equipo":"Atletico de Madrid",
+        "posicion": "Defensor",
+        "detalle": "Lateral derecho",
+        "foto": "image/molina.webp"
+    },
+    {
+        "id": 13,
+        "nombre": "Gonzalo Montiel",
+        "edad": 28,
+        "equipo": "River Plate",
+        "posicion": "Defensor",
+        "detalle":"Lateral derecho",
+        "foto": "image/montiel.webp"
+    },
+    {
+        "id": 14,
+        "nombre": "Nicolas Tagliafico",
+        "edad": 33,
+        "equipo": "Lyon",
+        "posicion": "Defensor",
+        "detalle": "Lateral izquierdo",
+        "foto": "image/tagliafico.webp"
+    },
+    {
+        "id": 15,
+        "nombre": "Marcos Acuña",
+        "edad": 33,
+        "equipo":"River Plate",
+        "posicion": "Defensor",
+        "detalle":"Lateral izquierdo",
+        "foto": "image/acuña.webp"
+    },
+    {
+        "id": 16,
+        "nombre": "Facundo Medina",
+        "edad": 26,
+        "equipo":"Olympique Marsella",
+        "posicion": "Defensor",
+        "detalle": "Central",
+        "foto": "image/medina.webp"
+    },
+    {
+        "id": 17,
+        "nombre": "Valentin Barco",
+        "edad": 21,
+        "equipo": "Racing de Estrasburgo",
+        "posicion": "Defensor",
+        "detalle": "Lateral izquierdo",
+        "foto": "image/barco.webp"
+    },
+    {
+        "id": 18,
+        "nombre": "Agustin Giay",
+        "edad": 22,
+        "equipo": "Palmeiras",
+        "posicion": "Defensor",
+        "detalle":"Lateral derecho",
+        "foto": "image/giay.webp"
+    },
+    {
+        "id": 19,
+        "nombre": "Aaron Anselmino",
+        "edad": 20,
+        "equipo":"Racing de Estrasburgo",
+        "posicion": "Defensor",
+        "detalle": "Central",
+        "foto": "image/anselmino.webp"
+    },
+    {
+        "id": 20,
+        "nombre": "Rodrigo De Paul",
+        "edad": 31,
+        "equipo": "Inter Miami",
+        "posicion": "Mediocampista",
+        "detalle": "Mediocampista central",
+        "foto": "image/depaul.webp"
+    },
+    {
+        "id": 21,
+        "nombre": "Enzo Fernandez",
+        "edad": 24,
+        "equipo": "Chelsea",
+        "posicion": "Mediocampista",
+        "detalle":"Mediocampista central",
+        "foto": "image/enzo.webp"
+    },
+    {
+        "id": 22,
+        "nombre": "Leandro Paredes",
+        "edad": 29,
+        "equipo": "Boca Juniors",
+        "posicion": "Mediocampista",
+        "detalle": "Mediocampista defensivo",
+        "foto": "image/paredes.webp"
+    },
+    {
+        "id": 23,
+        "nombre": "Guido Rodriguez",
+        "edad": 31,
+        "equipo": "Valencia",
+        "posicion": "Mediocampista",
+        "detalle":"Mediocampista defensivo",
+        "foto": "image/guido.webp"
+    },
+    {
+        "id": 24,
+        "nombre": "Alexis Mac Allister",
+        "edad": 27,
+        "equipo": "Liverpool",
+        "posicion": "Mediocampista",
+        "detalle": "Mediocampista ofensivo",
+        "foto": "image/alexis.webp"
+    },
+    {
+        "id": 25,
+        "nombre": "Thiago Almada",
+        "edad": 24,
+        "equipo": "Atletico de Madrid",
+        "posicion": "Mediocampista",
+        "detalle":"Mediocampista ofensivo",
+        "foto": "image/almada.webp"
+    },
+    {
+        "id": 26,
+        "nombre": "Giovani Lo Celso",
+        "edad": 29,
+        "equipo": "Betis",
+        "posicion": "Mediocampista",
+        "detalle": "Mediocampista ofensivo",
+        "foto": "image/locelso.webp"
+    },
+    {
+        "id": 27,
+        "nombre": "Exequiel Palacios",
+        "edad": 26,
+        "equipo": "Bayer Leverkusen",
+        "posicion": "Mediocampista",
+        "detalle":"Mediocampista central",
+        "foto": "image/palacios.webp"
+    },
+    {
+        "id": 28,
+        "nombre": "Alan Varela",
+        "edad": 24,
+        "equipo": "Porto",
+        "posicion": "Mediocampista",
+        "detalle":"Mediocampista defensivo",
+        "foto": "image/varela.webp"
+    },
+    {
+        "id": 29,
+        "nombre": "Exequiel Fernandez",
+        "edad": 23,
+        "equipo":"Bayer Leverkusen",
+        "posicion": "Mediocampista",
+        "detalle":"Mediocampista central",
+        "foto": "image/equi.webp"
+    },
+    {
+        "id": 30,
+        "nombre": "Nicolas Paz",
+        "edad": 21,
+        "equipo": "Como",
+        "posicion": "Mediocampista",
+        "detalle":"Mediocampista ofensivo",
+        "foto": "image/paz.webp"
+    },
+    {
+        "id": 31,
+        "nombre": "Lionel Messi",
+        "edad": 38,
+        "equipo": "Inter Miami",
+        "posicion": "Delantero",
+        "detalle": "Segundo delantero",
+        "foto": "image/messi.webp"
+    },
+    {
+        "id": 32,
+        "nombre": "Paulo Dybala",
+        "edad": 32,
+        "equipo": "Roma",
+        "posicion": "Delantero",
+        "detalle":"Segundo delantero",
+        "foto": "image/dybala.webp"
+    },
+    {
+        "id": 33,
+        "nombre": "Franco Mastantuono",
+        "edad": 18,
+        "equipo": "Real Madrid",
+        "posicion": "Delantero",
+        "detalle":"Segundo delantero",
+        "foto": "image/mastantuono.webp"
+    },
+    {
+        "id": 34,
+        "nombre": "Alejandro Garnacho",
+        "edad": 21,
+        "equipo": "Chelsea",
+        "posicion": "Delantero",
+        "detalle": "Extremo",
+        "foto": "image/garnacho.webp"
+    },
+    {
+        "id": 35,
+        "nombre": "Giuliano Simeone",
+        "edad": 23,
+        "equipo":"Atletico de Madrid",
+        "posicion": "Delantero",
+        "detalle": "Extremo",
+        "foto": "image/simeone.webp"
+    },
+    {
+        "id": 36,
+        "nombre": "Nicolas Gonzalez",
+        "edad": 27,
+        "equipo":"Atletico de Madrid",
+        "posicion": "Delantero",
+        "detalle":"Extremo",
+        "foto": "image/gonzalez.webp"
+    },
+    {
+        "id": 37,
+        "nombre": "Angel Di Maria",
+        "edad": 38,
+        "equipo": "Rosario Central",
+        "posicion": "Delantero",
+        "detalle": "Extremo",
+        "foto": "image/dimaria.webp"
+    },
+    {
+        "id": 38,
+        "nombre": "Matias Soule",
+        "edad": 21,
+        "equipo": "Roma",
+        "posicion": "Delantero",
+        "detalle": "Extremo",
+        "foto": "image/soule.webp"
+    },
+    {
+        "id": 39,
+        "nombre": "Lautaro Martinez",
+        "edad": 28,
+        "equipo": "Inter",
+        "posicion": "Delantero",
+        "detalle": "Delantero centro",
+        "foto": "image/lautaro.webp"
+    },
+    {
+        "id": 40,
+        "nombre": "Julian Alvarez",
+        "edad": 26,
+        "equipo":"Atletico de Madrid",
+        "posicion": "Delantero",
+        "detalle": "Delantero centro",
+        "foto": "image/julian.webp"
+    },
+    {
+        "id": 41,
+        "nombre": "Joaquin Panichelli",
+        "edad": 23,
+        "equipo": "Racing de Estrasburgo",
+        "posicion": "Delantero",
+        "detalle":"Delantero centro",
+        "foto": "image/panichelli.webp"
+    },
+    {
+        "id": 42,
+        "nombre": "Jose Lopez",
+        "edad": 25,
+        "equipo": "Palmeiras",
+        "posicion": "Delantero",
+        "detalle":"Delantero centro",
+        "foto": "image/lopez.webp"
+    }
+]
