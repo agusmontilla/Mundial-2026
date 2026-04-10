@@ -85,7 +85,7 @@ function actualizarListaVisual(){
     listaConvocadosUI.innerHTML = ""
     listaConvocados.forEach((jugador, indice) => {
         listaConvocadosUI.innerHTML += `<li> ${jugador} 
-                                            <button id="boton-sacar-jugador"  onclick="sacarJugador(${indice})"> X </button>
+                                            <button class="boton-sacar-jugador"  onclick="sacarJugador(${indice})"> ✕ </button>
                                         </li>`
     })
     contadorConvocadosUI.innerText = listaConvocados.length
@@ -95,24 +95,9 @@ function sacarJugador(i){
     listaConvocados.splice(i, 1)
     if (banderaFinal === false){  
         actualizarListaVisual()
+        armarCartas(posiciones[posicionActual])
     }else{
-        let acumulador = ""
-        interfazDt.classList.add("contenedor-centrado-final");
-        listaConvocados.forEach((jugador, indice) =>{
-            acumulador += `<li>${jugador}
-            <button id="boton-sacar-jugador"  onclick="sacarJugador(${indice})"> X </button>
-            </li>`
-        })
-        interfazDt.innerHTML = ""
-        interfazDt.innerHTML = `
-        <div class="diseño-resumen">
-            <h2>Lista final</h2>
-            <ul> ${acumulador}
-             </ul>
-            <p> Total convocados: ${listaConvocados.length}/26 </p>
-
-        </div>
-    `
+        resumenFinal()
     }
     
 }
@@ -155,12 +140,22 @@ function actualizarBotones(){
 function resumenFinal(){
     let acumulador = "";
     banderaFinal = true;
+
+    seccionConvocatoria.style.display = "none";
+    seccionLista.style.display = "none";
+
     interfazDt.classList.add("contenedor-centrado-final");
-    listaConvocados.forEach((jugador, indice) =>{
+
+    if (listaConvocados.length === 0){
+        acumulador = "<li>No seleccionaste ningún jugador.</li>"
+    }else{
+        listaConvocados.forEach((jugador, indice) =>{
         acumulador += `<li>${jugador}
-        <button id="boton-sacar-jugador" onclick="sacarJugador(${indice})"> X </button>
+        <button class="boton-sacar-jugador" onclick="sacarJugador(${indice})"> ✕ </button>
         </li>`
     })
+    }
+
     interfazDt.innerHTML = ""
     interfazDt.innerHTML = `
         <div class="diseño-resumen">
